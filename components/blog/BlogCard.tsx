@@ -12,18 +12,20 @@ export function BlogCard({ post, delay = 0 }: BlogCardProps) {
 
   return (
     <CardReveal as="article" delay={delay} className="telvis-glass telvis-blog-card">
-      <CardRevealPart>
-        <Link href={href} className="telvis-blog-card-media">
-          <img
-            src={post.image}
-            alt={post.imageAlt}
-            width={1280}
-            height={720}
-            loading="lazy"
-            className="telvis-blog-card-img"
-          />
-        </Link>
-      </CardRevealPart>
+      {post.image ? (
+        <CardRevealPart>
+          <Link href={href} className="telvis-blog-card-media">
+            <img
+              src={post.image}
+              alt={post.imageAlt ?? post.title}
+              width={1280}
+              height={720}
+              loading="lazy"
+              className="telvis-blog-card-img"
+            />
+          </Link>
+        </CardRevealPart>
+      ) : null}
       <div className="telvis-blog-card-body">
         <CardRevealPart>
           <p className="telvis-blog-card-meta">

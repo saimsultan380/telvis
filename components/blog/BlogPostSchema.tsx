@@ -40,7 +40,7 @@ export function BlogPostSchema({ post }: { post: BlogPost }) {
             url: absoluteAssetUrl(brandAssets.logo512),
           },
         },
-        image: [absoluteAssetUrl(post.image)],
+        image: [absoluteAssetUrl(post.image ?? brandAssets.ogImage)],
         keywords: post.keywords.join(", "),
       },
     ],

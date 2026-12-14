@@ -3198,6 +3198,898 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "best-iptv-uk-to-buy",
+    title:
+      "Best IPTV UK: Find the Best IPTV in the UK to Buy at Discounted Prices",
+    seoTitle: "Best IPTV in UK to Buy Best UK IPTV at Discounted Prices",
+    description:
+      "Find the best IPTV UK, compare the best IPTV in UK and best IPTV for UK viewers, then explore best UK IPTV plans, prices & Telvis's IPTV 24-hour free trial",
+    keywords: [
+      "best IPTV UK",
+      "best IPTV in UK",
+      "best IPTV for UK",
+      "best UK IPTV plans",
+      "IPTV 24-hour free trial",
+    ],
+    category: "Pricing & value",
+    readMinutes: 12,
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    image: "/best-iptv-uk-buying-guide-thumbnail.webp",
+    imageAlt: "Best IPTV UK buying guide and discounted subscription plans",
+    excerpt:
+      "Compare what makes a UK IPTV subscription worth buying, review Telvis plan pricing from £9.99, and follow a step-by-step checklist for testing with a 24-hour free trial.",
+    blocks: [
+      {
+        type: "p",
+        text: "Looking for the best IPTV UK service with a wide range of live television, sports, movies and TV series at an affordable price? Choosing the right IPTV subscription can be difficult when providers advertise different channel libraries, streaming quality, device support and subscription deals.",
+      },
+      {
+        type: "p",
+        text: "The best IPTV in UK option is not necessarily the one with the biggest advertised channel count or the lowest price. You should also consider streaming performance, available content, compatible devices, customer support, subscription terms and whether the provider has the necessary rights to distribute its channels.",
+      },
+      {
+        type: "p",
+        text: "If you want the best IPTV for UK viewing, this guide explains what to compare before buying, how to recognise a suitable subscription and what Telvis IPTV offers. You can also explore the available plans, compare discounted subscription durations and test the service with a free 24-hour trial before making your decision.",
+      },
+      {
+        type: "h2",
+        text: "What Is the Best IPTV UK Service?",
+      },
+      {
+        type: "p",
+        text: "The best UK IPTV service is one that matches your viewing preferences, works with your devices and provides clear subscription terms. Some viewers mainly want British entertainment and news, while others are interested in sports, international channels, films and television series.",
+      },
+      {
+        type: "p",
+        text: "Before choosing a provider, consider these important factors:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Channel selection: Check whether the service lists the UK and international channels you actually want.",
+          "Streaming quality: Look for available HD, Full HD and 4K content, but confirm the quality on your own device.",
+          "Device compatibility: Make sure the service works with your Firestick, Smart TV, Android TV, iPhone or computer.",
+          "Affordable pricing: Compare the total subscription price and average monthly cost.",
+          "Free trial: Test the service before committing to a longer plan.",
+          "Customer support: Check whether you can get help with installation, login details and technical problems.",
+          "Clear subscription terms: Understand the connection allowance, renewal conditions and refund policy.",
+          "Content rights: Make sure the provider is authorised to distribute the channels and programmes it offers.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A provider that meets these requirements is a more sensible choice than one selected only because it advertises thousands of channels at an unusually low price.",
+      },
+      {
+        type: "h2",
+        text: "Best IPTV in UK: What Should You Compare Before Buying?",
+      },
+      {
+        type: "p",
+        text: "If you are comparing IPTV providers in the UK, use the following checklist to evaluate each option. These details can help you avoid paying for a subscription that does not suit your household.",
+      },
+      {
+        type: "h3",
+        text: "1. Available UK and International Channels",
+      },
+      {
+        type: "p",
+        text: "Start by checking the channel categories. A useful IPTV subscription should make it easy to identify the types of content available. Depending on your interests, you may want to explore:",
+      },
+      {
+        type: "ul",
+        items: [
+          "British entertainment and general television",
+          "UK news and documentary channels",
+          "Sports and live-event categories",
+          "Movies and television series",
+          "Children's and family entertainment",
+          "Music and lifestyle programming",
+          "International channels and regional content",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not rely on a provider's total channel count alone. Ask for the current channel list and check whether your preferred channels are included.",
+      },
+      {
+        type: "h3",
+        text: "2. HD, Full HD and 4K Streaming",
+      },
+      {
+        type: "p",
+        text: "Picture quality is another important factor when choosing the best IPTV for UK viewers. Some services advertise HD, Full HD and 4K streams, but not every channel is necessarily available in every resolution. Actual quality depends on the source, device, application and internet connection. Before purchasing, test different channels and content categories to check whether the picture remains clear and playback stays consistent during your usual viewing hours.",
+      },
+      {
+        type: "h3",
+        text: "3. Compatible Devices and IPTV Applications",
+      },
+      {
+        type: "p",
+        text: "A good IPTV setup should work with the devices you already own, provided they meet the application's requirements. Common device categories include:",
+      },
+      {
+        type: "table",
+        headers: ["Device", "What to check"],
+        rows: [
+          [
+            "Amazon Firestick",
+            "Compatible Fire TV app and installation instructions",
+          ],
+          [
+            "Android TV",
+            "Supported application or Xtream Codes player",
+          ],
+          ["Samsung Smart TV", "Compatible Tizen IPTV application"],
+          ["LG Smart TV", "Compatible webOS IPTV application"],
+          ["iPhone and iPad", "Supported iOS IPTV player"],
+          ["Android phones and tablets", "Compatible Android application"],
+          ["Windows and Mac", "Supported desktop player or application"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Remember that an IPTV subscription and an IPTV player are different things. The subscription provides account access to the available content, while the player is the application used to browse and play it.",
+      },
+      {
+        type: "h3",
+        text: "4. Stable Playback and Streaming Performance",
+      },
+      {
+        type: "p",
+        text: "A large content library is not useful if the streams do not play properly on your internet connection. Check whether the provider offers setup assistance and practical troubleshooting guidance. During a trial, test several channels rather than relying on one successful playback test — your broadband speed, Wi-Fi signal, router, device performance and the individual stream can all affect viewing quality.",
+      },
+      {
+        type: "h3",
+        text: "5. Customer Support and Installation Help",
+      },
+      {
+        type: "p",
+        text: "First-time IPTV users may need assistance with application installation, account activation, login details or playlist configuration. Before buying, check how the provider handles support enquiries and look for clear contact information and instructions for reporting technical issues.",
+      },
+      {
+        type: "h2",
+        text: "Best UK IPTV Plans: Telvis Subscription Prices Compared",
+      },
+      {
+        type: "p",
+        text: "If affordability is one of your main priorities, compare the total cost of each subscription rather than looking only at its advertised monthly equivalent. Telvis IPTV offers four subscription durations, with the same listed core catalogue and access features across the plans. The main difference is the length of access and the total price.",
+      },
+      {
+        type: "table",
+        headers: [
+          "Subscription",
+          "Total price",
+          "Average monthly cost",
+          "Best suited for",
+        ],
+        rows: [
+          [
+            "1 Month",
+            "£9.99",
+            "£9.99",
+            "Short-term testing after the trial",
+          ],
+          [
+            "3 Months",
+            "£24.99",
+            "£8.33",
+            "Viewers wanting a shorter commitment",
+          ],
+          [
+            "6 Months",
+            "£39.99",
+            "£6.67",
+            "Regular viewers looking for better value",
+          ],
+          [
+            "12 Months",
+            "£49.99",
+            "£4.17",
+            "Users who have tested the service and prefer a longer plan",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Prices shown are the published Telvis plan prices. Check the live subscription page for current offers and terms before ordering.",
+      },
+      {
+        type: "h3",
+        text: "Which Telvis IPTV Plan Offers the Best Value?",
+      },
+      {
+        type: "p",
+        text: "The one-month plan is suitable if you prefer a shorter paid subscription and want to avoid committing to several months at once. The three-month and six-month options reduce the average monthly cost compared with the monthly plan. The 12-month plan has the lowest average monthly cost at approximately £4.17 — though you should test the service first and make sure the available content, device compatibility and terms meet your requirements before selecting an annual subscription.",
+      },
+      {
+        type: "h2",
+        text: "Why Consider Telvis When Comparing the Best IPTV UK Options?",
+      },
+      {
+        type: "p",
+        text: "When looking for the best IPTV UK subscription, it is worth comparing the actual features, pricing and trial arrangements rather than relying on advertising claims. Telvis IPTV provides an internet-based television service with a listed catalogue of more than 20,000 live channels and over 80,000 movies and series, designed for compatible streaming devices and IPTV applications.",
+      },
+      {
+        type: "h3",
+        text: "20,000+ Listed Live Channels",
+      },
+      {
+        type: "p",
+        text: "Browse the advertised live television catalogue across different categories, including entertainment, sports, news, documentaries, lifestyle and international programming. Individual listings can change, so use the trial to check the channels you want to watch.",
+      },
+      {
+        type: "h3",
+        text: "80,000+ Listed Movies and Series",
+      },
+      {
+        type: "p",
+        text: "Telvis also advertises a library of more than 80,000 movies and television series. You can explore available titles by category and browse the on-demand selection through a supported application.",
+      },
+      {
+        type: "h3",
+        text: "HD, Full HD and Selected 4K Content",
+      },
+      {
+        type: "p",
+        text: "Explore available HD, Full HD and selected 4K streams where supported. Not every channel or programme is necessarily available in 4K — your viewing quality will depend on the source, device, application and internet connection.",
+      },
+      {
+        type: "h3",
+        text: "Dedicated Application and Compatible IPTV Players",
+      },
+      {
+        type: "p",
+        text: "Telvis provides a dedicated application for supported devices and also supports Xtream Codes through compatible third-party players. Check the installation instructions for your particular device before choosing an application, as some third-party players may have their own purchase or activation fees.",
+      },
+      {
+        type: "h3",
+        text: "EPG and Selected Catch-Up TV",
+      },
+      {
+        type: "p",
+        text: "The Electronic Programme Guide (EPG) displays programme information and schedules where data is available. Selected Catch-Up content is also available on supported listings depending on the individual channel and programme.",
+      },
+      {
+        type: "h3",
+        text: "24/7 Customer Support",
+      },
+      {
+        type: "p",
+        text: "If you need help with your subscription, account details or installation, you can contact the Telvis support team through WhatsApp or email. Support is available around the clock, although response times may vary depending on the enquiry.",
+      },
+      {
+        type: "h2",
+        text: "Get the Best IPTV Deals in UK with a Free 24-Hour Trial",
+      },
+      {
+        type: "p",
+        text: "Buying a longer IPTV subscription without testing it first is not a good idea. You should check the service on your own device and internet connection before spending money. Telvis offers a free 24-hour IPTV trial so you can explore its features before choosing a paid plan.",
+      },
+      {
+        type: "h3",
+        text: "What Should You Test During the Free IPTV Trial?",
+      },
+      {
+        type: "ul",
+        items: [
+          "Device compatibility: Confirm that your Firestick, Smart TV, Android device or other supported equipment works with the service.",
+          "Account activation: Make sure your supplied login details work correctly.",
+          "Channel availability: Browse the current channel list and check your preferred categories.",
+          "Picture and sound: Test different streams to assess playback quality.",
+          "Movies and series: Explore the available on-demand categories.",
+          "EPG information: Check whether programme schedules appear where supported.",
+          "Catch-Up: Test selected Catch-Up listings if you use this feature.",
+          "Normal viewing hours: Check performance at the times you usually watch television.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you experience a problem during the trial, contact support before choosing a paid subscription.",
+      },
+      {
+        type: "h2",
+        text: "How to Buy the Best IPTV in UK: A Simple Step-by-Step Guide",
+      },
+      {
+        type: "p",
+        text: "Once you have compared the available features and decided which subscription suits you, follow these steps to get started with Telvis:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Request Your Free IPTV Trial: Visit the Telvis free trial page and contact the support team to request trial access, noting which device and application you prefer.",
+          "Receive Your Account Details: Keep your supplied username, password and server details available for configuring a compatible IPTV player.",
+          "Install the Recommended Application: Install the dedicated Telvis application on a supported device or use a compatible IPTV player following the Telvis IPTV installation guide.",
+          "Test the Available Content: Enter your account details, allow the categories to load, and test live television, movies and series on your normal internet connection.",
+          "Choose Your Subscription: Compare the one-month, three-month, six-month and twelve-month options and read the applicable terms, connection allowance and refund conditions before ordering.",
+          "Contact Support if You Need Help: Reach out to the Telvis team through its published support channels for activation, installation or account questions.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Is IPTV Legal in the UK?",
+      },
+      {
+        type: "p",
+        text: "IPTV is a technology for delivering television over an internet connection. Using IPTV technology is not automatically illegal — what matters is whether the provider has the necessary permission or broadcasting rights to distribute the channels, films and programmes it offers.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Check that the provider is identifiable and publishes clear terms.",
+          "Ask about the rights covering the content it distributes.",
+          "Be cautious of services promising every premium channel or sporting event at an unusually low price.",
+          "Avoid unknown applications or downloads from untrusted sources.",
+          "Read the privacy, payment, refund and subscription conditions.",
+          "Only access content you are legally entitled to watch.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A low price or large channel count does not prove that a service is authorised. Make content rights part of your buying decision, alongside price and streaming quality.",
+      },
+      {
+        type: "h2",
+        text: "Best IPTV for UK Viewers: Which Subscription Should You Choose?",
+      },
+      {
+        type: "p",
+        text: "The right subscription depends on your viewing habits and budget. Here is a simple way to approach the decision:",
+      },
+      {
+        type: "table",
+        headers: ["Your priority", "What to look for"],
+        rows: [
+          [
+            "Everyday British television",
+            "Check the available UK entertainment and general channels",
+          ],
+          [
+            "Live sports",
+            "Verify the specific sports channels and event availability",
+          ],
+          [
+            "Movies and series",
+            "Explore the on-demand catalogue and available titles",
+          ],
+          [
+            "Multiple devices",
+            "Confirm compatible applications and simultaneous connection limits",
+          ],
+          [
+            "Lower monthly cost",
+            "Compare the total price of longer subscription plans",
+          ],
+          [
+            "First-time IPTV setup",
+            "Choose a provider offering clear installation instructions",
+          ],
+          [
+            "Better buying confidence",
+            "Test the service with a trial before paying",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are comparing the best UK IPTV options, do not select a provider based on a single feature. Consider the complete package, including available content, device support, pricing, support and content rights. For Telvis, the 24-hour trial is the sensible starting point.",
+      },
+      {
+        type: "h2",
+        text: "Frequently Asked Questions About the Best IPTV UK",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "1. What is the best IPTV UK service?",
+            answer:
+              "The best IPTV UK service depends on your viewing preferences, device, budget and the content you want to access. Compare channel availability, streaming quality, subscription terms, customer support and content rights before buying.",
+          },
+          {
+            question:
+              "2. Which is the best IPTV in UK for live TV and entertainment?",
+            answer:
+              "Look for a service with clearly listed live television categories, suitable device support and reliable playback on your internet connection. Test the channels you regularly watch before choosing a paid plan.",
+          },
+          {
+            question: "3. Where can I buy the best UK IPTV subscription?",
+            answer:
+              "You can compare Telvis IPTV's published subscription options on its plans page. The service also offers a free 24-hour trial, so you can check its features before purchasing.",
+          },
+          {
+            question: "4. How much does Telvis IPTV cost in the UK?",
+            answer:
+              "Telvis currently lists four plans: £9.99 for one month, £24.99 for three months, £39.99 for six months and £49.99 for twelve months. Check the official plans page for current prices and terms.",
+          },
+          {
+            question: "5. Does Telvis IPTV offer discounted prices?",
+            answer:
+              "Yes. Telvis offers longer subscription options at lower average monthly costs. The three-month plan averages £8.33 per month, the six-month plan £6.67 and the twelve-month plan approximately £4.17.",
+          },
+          {
+            question:
+              "6. Can I try Telvis IPTV before buying a subscription?",
+            answer:
+              "Yes. Telvis offers a free 24-hour trial. You can test the service on your own device and internet connection, explore the available categories and check whether the setup meets your requirements.",
+          },
+          {
+            question:
+              "7. Does the best IPTV for UK viewers work on Firestick?",
+            answer:
+              "Many IPTV services support compatible Fire TV applications. Telvis provides a dedicated application for supported devices and installation guidance. Check your specific Firestick model and follow the relevant setup instructions.",
+          },
+          {
+            question: "8. Can I use a UK IPTV subscription on a Smart TV?",
+            answer:
+              "Yes, provided your television supports a compatible application. Samsung, LG and other Smart TVs use different operating systems, so check application availability for your particular model.",
+          },
+          {
+            question: "9. Does Telvis IPTV include sports channels?",
+            answer:
+              "Telvis lists sports categories covering football, cricket, rugby, motorsports and other sports. Specific channel and event availability can change, so check the current listings during your trial.",
+          },
+          {
+            question: "10. Does Telvis IPTV offer HD and 4K streaming?",
+            answer:
+              "Telvis advertises HD, Full HD and selected 4K streams. Actual picture quality varies according to the individual source, device, application and internet connection.",
+          },
+          {
+            question:
+              "11. How many devices can I use with one IPTV subscription?",
+            answer:
+              "The number of simultaneous connections depends on the allowance included with your selected plan. Contact Telvis support and confirm the screen limit before ordering if several people want to watch at the same time.",
+          },
+          {
+            question: "12. Is cheap IPTV UK always the best option?",
+            answer:
+              "No. A low subscription price does not guarantee good streaming, suitable content or authorised access. Compare the total cost, available features, customer support, device compatibility and content rights before purchasing.",
+          },
+          {
+            question: "13. Is IPTV legal in the UK?",
+            answer:
+              "IPTV technology is legal, but a provider must have the necessary rights to distribute the content it offers. Always check a service's content rights and terms before subscribing.",
+          },
+          {
+            question: "14. Does Telvis IPTV offer a refund?",
+            answer:
+              "Telvis publishes a seven-day refund guarantee for eligible paid orders, subject to its Refund Policy. Read the policy conditions before purchasing to understand which orders qualify.",
+          },
+        ],
+      },
+      {
+        type: "cta",
+        title: "Ready to compare your UK IPTV options?",
+        body: "Start with a free 24-hour Telvis IPTV trial on your usual device, or compare our published 1, 3, 6 and 12-month subscription plans.",
+        primaryLabel: "Start Your Free 24-Hour IPTV Trial",
+        primaryHref: routes.trial,
+        secondaryLabel: "Compare Telvis IPTV Subscription Plans",
+        secondaryHref: routes.plans,
+      },
+    ],
+  },
+  {
+    slug: "iptv-down-uk",
+    title: "IPTV Down? How to Fix IPTV Not Working in the UK in Minutes",
+    seoTitle: "IPTV Down? How to Fix IPTV Not Working in the UK in Minutes",
+    description:
+      "Is IPTV down in the UK? Learn why IPTV is down, fix IPTV not working, buffering, channel errors & connection problems with these practical steps in minutes",
+    keywords: [
+      "IPTV down",
+      "IPTV UK down",
+      "IPTV not working",
+      "fix IPTV down",
+      "IPTV troubleshooting UK",
+    ],
+    category: "Troubleshooting",
+    readMinutes: 13,
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    image: "/iptv-down-troubleshooting-thumbnail.webp",
+    imageAlt: "IPTV down UK troubleshooting guide for Firestick, Smart TV and iPhone",
+    excerpt:
+      "Find out whether IPTV is actually down or if a local Wi-Fi, app, device or account issue is causing errors — plus 10 practical fixes for Firestick, Smart TV and iPhone.",
+    blocks: [
+      {
+        type: "p",
+        text: "Searching for IPTV down, IPTV is down or IPTV UK down because your channels have suddenly stopped working? IPTV problems can happen for several reasons, including an unstable internet connection, an outdated application, incorrect account details, device issues or a temporary problem with the stream source.",
+      },
+      {
+        type: "p",
+        text: "Before assuming your IPTV provider is offline, it is worth checking a few things. Sometimes the problem affects only one channel, while other times the entire application stops connecting.",
+      },
+      {
+        type: "p",
+        text: "This guide explains how to check whether IPTV is down, identify the cause and get your service working again. Whether you use a Firestick, Samsung Smart TV, LG TV, Android TV, iPhone or another compatible device, follow these practical steps to troubleshoot IPTV problems.",
+      },
+      {
+        type: "h2",
+        text: "Is IPTV Down Right Now?",
+      },
+      {
+        type: "p",
+        text: "If your IPTV service has stopped working, first determine whether the problem affects your entire connection or just the IPTV application. An IPTV service may appear to be down when:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Live TV channels are not loading.",
+          "The IPTV application displays a connection error.",
+          "All channels show a black screen.",
+          "Movies and TV series are unavailable.",
+          "The player keeps loading without starting playback.",
+          "Your account details are no longer accepted.",
+          "Streams work on one device but not another.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These symptoms do not always mean the provider is experiencing an outage. A weak Wi-Fi connection, expired subscription, incorrect server address or temporary application problem can produce similar results. Quick check: open another website or streaming application on the same device. If other services also fail, investigate your internet connection first; if everything else works, continue with the troubleshooting steps below.",
+      },
+      {
+        type: "h2",
+        text: "Why Is IPTV Down or Not Working?",
+      },
+      {
+        type: "p",
+        text: "There is no single reason why IPTV stops working. The cause depends on the error, device, application and affected channels. Here are some common possibilities:",
+      },
+      {
+        type: "h3",
+        text: "1. Internet Connection Problems",
+      },
+      {
+        type: "p",
+        text: "IPTV needs an active internet connection to load channels and stream content. If your broadband connection becomes unstable, the player may stop loading or repeatedly buffer due to weak Wi-Fi signals, router problems, broadband interruptions, network congestion, slow mobile data or too many devices using the connection.",
+      },
+      {
+        type: "h3",
+        text: "2. Temporary IPTV Server or Stream Problems",
+      },
+      {
+        type: "p",
+        text: "Sometimes a particular stream or service endpoint may become temporarily unavailable. For example, one channel might stop playing while the rest of the channel list continues to work, indicating a problem with that individual stream. If all channels stop connecting at the same time, the issue could be related to the service or its connection settings.",
+      },
+      {
+        type: "h3",
+        text: "3. IPTV Application Errors",
+      },
+      {
+        type: "p",
+        text: "An outdated or malfunctioning IPTV player can prevent channels from loading correctly. Common issues include an outdated app version, corrupted temporary data, incorrect player settings, application crashes or compatibility issues after a device update.",
+      },
+      {
+        type: "h3",
+        text: "4. Expired or Inactive Subscription",
+      },
+      {
+        type: "p",
+        text: "If your subscription has expired, the IPTV player may still open, but the channels might not play. An inactive account, incorrect login information or an account-related restriction can also prevent access — check your subscription status before changing application settings.",
+      },
+      {
+        type: "h3",
+        text: "5. Device or Software Problems",
+      },
+      {
+        type: "p",
+        text: "Older streaming devices may struggle with newer applications or high-resolution streams. Low available storage, outdated operating software and background applications can also affect playback.",
+      },
+      {
+        type: "h3",
+        text: "6. VPN or Network Configuration Issues",
+      },
+      {
+        type: "p",
+        text: "A VPN, firewall, DNS configuration or network restriction may sometimes interfere with an IPTV connection. If you use a VPN, test the connection using your normal network settings where lawful and permitted by your provider. Do not use a VPN to bypass geographical restrictions or broadcasting rights.",
+      },
+      {
+        type: "h2",
+        text: "How to Fix IPTV Down Issues: 10 Practical Solutions",
+      },
+      {
+        type: "p",
+        text: "If you are searching for how to fix IPTV when it is down, work through these steps in order. They help identify common problems without unnecessarily deleting your account or reinstalling applications.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: Check Whether Your Internet Is Working",
+      },
+      {
+        type: "p",
+        text: "Open a browser or another streaming application on your Firestick, Smart TV or mobile device to confirm whether pages and videos load normally. If other services also fail, reconnect to Wi-Fi or test another reliable network.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Restart Your IPTV Application",
+      },
+      {
+        type: "p",
+        text: "Close your IPTV application completely so it is not running in the background, wait a few seconds, reopen it and test a different channel.",
+      },
+      {
+        type: "h3",
+        text: "Step 3: Restart Your Streaming Device",
+      },
+      {
+        type: "p",
+        text: "Exit the IPTV application, open your device's settings, select Restart where available (or use the manufacturer's recommended restart method), wait for it to reconnect to the internet and test the channels again.",
+      },
+      {
+        type: "h3",
+        text: "Step 4: Restart Your Wi-Fi Router",
+      },
+      {
+        type: "p",
+        text: "Turn off your router, wait around 30 seconds, reconnect the power and allow it to restart fully before reconnecting your IPTV device and testing the service.",
+      },
+      {
+        type: "h3",
+        text: "Step 5: Check Whether One Channel or All Channels Are Down",
+      },
+      {
+        type: "p",
+        text: "This is one of the most useful troubleshooting checks:",
+      },
+      {
+        type: "table",
+        headers: ["What happens", "Possible cause", "What to do"],
+        rows: [
+          [
+            "One channel does not work",
+            "Individual stream issue",
+            "Test another channel",
+          ],
+          [
+            "Several channels fail",
+            "Category or source problem",
+            "Check other categories and contact support",
+          ],
+          [
+            "All channels fail",
+            "Connection, account or service issue",
+            "Check internet and account status",
+          ],
+          [
+            "Live TV works but movies do not",
+            "On-demand or catalogue issue",
+            "Test another title and report the issue",
+          ],
+          [
+            "Channels work on another device",
+            "Original device or player issue",
+            "Check app and device settings",
+          ],
+          [
+            "Nothing works on any device",
+            "Possible account or provider issue",
+            "Contact your provider",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Step 6: Check Your IPTV Subscription",
+      },
+      {
+        type: "p",
+        text: "If your IPTV player opens but does not play any content, check your subscription expiry date, account activation status, username, password and server address. If you have recently renewed, confirm that the renewal has been processed.",
+      },
+      {
+        type: "h3",
+        text: "Step 7: Update Your IPTV Application",
+      },
+      {
+        type: "p",
+        text: "An outdated player may cause login, compatibility or playback issues. Check the Apple App Store or your device's official application store for updates. Do not install unknown application files from untrusted websites.",
+      },
+      {
+        type: "h3",
+        text: "Step 8: Clear Temporary App Cache Where Available",
+      },
+      {
+        type: "p",
+        text: "On compatible Android TV or Firestick devices, open Settings > Apps, select your IPTV player and choose Clear Cache if available. Be careful not to select Clear Data unless you are prepared to re-enter your login details and settings.",
+      },
+      {
+        type: "h3",
+        text: "Step 9: Check VPN and Network Settings",
+      },
+      {
+        type: "p",
+        text: "If you use a VPN or custom DNS settings, verify that the connection is stable, temporarily test your normal network connection where permitted, and restart the IPTV player after making network changes.",
+      },
+      {
+        type: "h3",
+        text: "Step 10: Contact IPTV Support",
+      },
+      {
+        type: "p",
+        text: "If you have completed the basic checks and IPTV is still down, contact your provider with your device model, IPTV player name, error message, whether one or all channels are affected, and when the problem started. Avoid sending your password in public messages.",
+      },
+      {
+        type: "h2",
+        text: "IPTV UK Down: Troubleshooting by Device",
+      },
+      {
+        type: "h3",
+        text: "IPTV Down on Amazon Firestick",
+      },
+      {
+        type: "p",
+        text: "Check that the Firestick is connected to Wi-Fi, check Settings for software updates, restart the Firestick, force-stop and clear cache for the IPTV app where available, and test different channels.",
+      },
+      {
+        type: "h3",
+        text: "IPTV Not Working on Samsung Smart TV",
+      },
+      {
+        type: "p",
+        text: "Samsung televisions use Tizen. Confirm the TV is connected to the internet, restart the TV, check the Samsung app store for player updates, update the TV software if needed, and verify your login details.",
+      },
+      {
+        type: "h3",
+        text: "IPTV Down on LG Smart TV",
+      },
+      {
+        type: "p",
+        text: "LG Smart TVs use webOS. Check Wi-Fi or Ethernet, restart the TV, check the LG Content Store for updates, confirm player compatibility with your webOS version, and do not attempt to install Android APK files.",
+      },
+      {
+        type: "h3",
+        text: "IPTV Not Working on Android TV & iPhone",
+      },
+      {
+        type: "p",
+        text: "On Android TV, restart the device, clear the app cache and check for Play Store updates. On iPhone, check Wi-Fi or 4G/5G, close and reopen the player, check the App Store for updates and verify your login details.",
+      },
+      {
+        type: "h2",
+        text: "How to Know If Your IPTV Provider Is Down or the Problem Is on Your Side",
+      },
+      {
+        type: "p",
+        text: "Before contacting support, use this comparison to identify where the problem is occurring:",
+      },
+      {
+        type: "table",
+        headers: ["Test", "Result", "What it may indicate"],
+        rows: [
+          [
+            "Other websites do not load",
+            "Internet connection fails",
+            "Broadband or router issue",
+          ],
+          [
+            "Other apps work, IPTV does not",
+            "IPTV-specific problem",
+            "Player, account or provider issue",
+          ],
+          [
+            "One channel fails",
+            "Other channels work",
+            "Individual stream problem",
+          ],
+          [
+            "IPTV fails on one device only",
+            "Works elsewhere",
+            "Device or application issue",
+          ],
+          [
+            "IPTV fails on multiple devices",
+            "Same account affected",
+            "Possible account or provider issue",
+          ],
+          [
+            "Login is rejected",
+            "Player cannot authenticate",
+            "Account or login details problem",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not assume that an IPTV service is down simply because a third-party status website reports a problem — such websites may not monitor your particular provider or individual streams. Only the provider can reliably confirm whether its own service is experiencing a wider interruption.",
+      },
+      {
+        type: "h2",
+        text: "IPTV Keeps Going Down: How to Reduce Future Problems",
+      },
+      {
+        type: "ul",
+        items: [
+          "Use reliable broadband that can handle your normal streaming requirements.",
+          "Improve Wi-Fi coverage by placing your router in a suitable position and reducing interference.",
+          "Use Ethernet where possible for more consistent network performance.",
+          "Keep your device and IPTV player updated.",
+          "Avoid unnecessary background downloads while streaming.",
+          "Check your account regularly to make sure your subscription is active.",
+          "Contact support early rather than repeatedly changing advanced settings.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Having IPTV Problems with Telvis? Get Support",
+      },
+      {
+        type: "p",
+        text: "If you are using Telvis IPTV and your channels are not loading, start by checking your internet connection, restarting the application and testing more than one channel. If the problem continues, contact the Telvis support team through WhatsApp (+44 7482 794475) or email (support@telvis.uk) with your device type, IPTV player name, any error message, and whether all or only selected channels are affected.",
+      },
+      {
+        type: "cta",
+        title: "Need help getting IPTV working again?",
+        body: "Check our device-by-device installation guide or message Telvis support directly for help with login, playback or setup.",
+        primaryLabel: "Contact Telvis Support",
+        primaryHref: routes.contact,
+        secondaryLabel: "Open Installation Guide",
+        secondaryHref: routes.installation,
+      },
+      {
+        type: "h2",
+        text: "Frequently Asked Questions About IPTV Being Down",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "1. Why is my IPTV down?",
+            answer:
+              "Your IPTV may be down because of an unstable internet connection, an application error, an expired subscription, incorrect login details or a temporary stream problem. Check your internet and test multiple channels before contacting your provider.",
+          },
+          {
+            question: "2. Is IPTV down in the UK today?",
+            answer:
+              "There is no single outage that affects every IPTV service in the UK. Different providers, applications and channels can experience separate problems. Check your provider's official announcements and contact its support team for current service information.",
+          },
+          {
+            question: "3. Why does my IPTV say unable to connect?",
+            answer:
+              "This message may appear when the application cannot reach its server or authenticate your account. Check your internet connection, username, password and server address. If everything is correct, ask your provider to investigate.",
+          },
+          {
+            question: "4. Why are all my IPTV channels not working?",
+            answer:
+              "If all channels stop playing, check your internet connection, subscription status and application settings. A wider account or service issue may also be responsible.",
+          },
+          {
+            question: "5. Why is only one IPTV channel down?",
+            answer:
+              "A single channel may be unavailable because of a temporary source problem, maintenance or a change in the channel listing. Test other channels to determine whether the problem is isolated.",
+          },
+          {
+            question:
+              "6. Why is my IPTV working on one device but not another?",
+            answer:
+              "The issue may be related to the device, application version, network settings or compatibility. Update the player, restart the affected device and confirm that it supports the application.",
+          },
+          {
+            question: "7. Does restarting my router fix IPTV problems?",
+            answer:
+              "It can help if your router has a temporary connection problem or unstable Wi-Fi. However, restarting the router will not fix an expired subscription, incorrect login details or an unavailable stream source.",
+          },
+          {
+            question: "8. Why does IPTV keep buffering and disconnecting?",
+            answer:
+              "Frequent buffering can result from weak Wi-Fi, network congestion, device limitations or problems with the stream source. Try Ethernet, reduce background downloads and test another channel.",
+          },
+          {
+            question:
+              "9. Should I reinstall my IPTV application if it is down?",
+            answer:
+              "Not immediately. First restart the application, check for updates and verify your account details. Reinstalling may remove saved settings and login information, so use it only when simpler troubleshooting steps fail.",
+          },
+          {
+            question:
+              "10. How can I contact Telvis if IPTV is not working?",
+            answer:
+              "You can contact Telvis through WhatsApp at +44 7482 794475 or email support@telvis.uk. Include your device, IPTV player, error message and a description of the problem so the team can investigate.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 /** Stable slugs for cross-page internal links. */
@@ -3210,6 +4102,8 @@ export const blogSlugs = {
   firestick: "iptv-on-firestick",
   premierLeague: "premier-league-on-iptv",
   iphone: "how-to-watch-uk-iptv-on-iphone",
+  bestIptvUk: "best-iptv-uk-to-buy",
+  iptvDown: "iptv-down-uk",
 } as const;
 
 export function blogPostHref(slug: string) {
